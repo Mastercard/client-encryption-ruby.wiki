@@ -22,7 +22,7 @@ To create a new `FieldLevelEncryption` or use the `OpenAPIInterceptor` object, y
 
 `dataEncoding`: encoding used to encode/decode encrypted fields, `'hex'` or `'base64'`.
 
-`publicKeyFingerprint`: *(optional if `publicKeyFingerprintType` is set)* public key fingerprint with hex encoding. When not provided, it is [computed](https://github.com/Mastercard/client-encryption-nodejs/blob/master/lib/mcapi/crypto/crypto.js#L233) from the library.
+`publicKeyFingerprint`: *(optional if `publicKeyFingerprintType` is set)* public key fingerprint with hex encoding. When not provided, it is [computed](https://github.com/Mastercard/client-encryption-ruby/blob/master/lib/mcapi/encryption/crypto/crypto.rb#L128) from the library.
 
 `publicKeyFingerprintType`: type of public fingerprint to generate, `certificate` or `publicKey`.
 

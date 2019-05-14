@@ -2,7 +2,7 @@ Whether you decide to use the library integrating with a generated OpenAPI Clien
 
 
 
-To create a new `FieldLevelEncryption` or use the `OpenAPIInterceptor` decorator object, you have to create a proper `config` object accordingly with the Mastercard Service you intend to use.
+To create a new `FieldLevelEncryption` or use the `OpenAPIInterceptor` object, you have to create a proper `config` object accordingly with the Mastercard Service you intend to use.
 
 
 

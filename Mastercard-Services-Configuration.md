@@ -11,7 +11,7 @@
     - [Mastercard Directory Services](#mastercard-directory-services)
 
 ## Overview <a name="overview"></a>
-Collection of Mastercard Services configuration object for the [Ruby client encryption](https://github.com/Mastercard/client-encryption-ruby) library.
+Predefined service configurations for the [Ruby client encryption](https://github.com/Mastercard/client-encryption-ruby) library.
 
 ## Configurations <a name="configurations"></a>
 

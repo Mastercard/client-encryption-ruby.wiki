@@ -57,6 +57,10 @@ Predefined service configurations for the [Ruby client encryption](https://githu
         {
           element: "cardInfo.encryptedData",
           obj: "cardInfo"
+        },
+        {
+          element: "fundingAccountInfo.encryptedPayload.encryptedData",
+          obj: "fundingAccountInfo.encryptedPayload"
         }],
       toDecrypt: [
         {
@@ -71,6 +75,10 @@ Predefined service configurations for the [Ruby client encryption](https://githu
         {
           element: "cardInfo.encryptedData",
           obj: "cardInfo"
+        },
+        {
+          element: "fundingAccountInfo.encryptedPayload.encryptedData",
+          obj: "fundingAccountInfo.encryptedPayload"
         }],
       toDecrypt: []
     },
@@ -239,7 +247,34 @@ Predefined service configurations for the [Ruby client encryption](https://githu
 ### [Payment Account Reference Inquiry](https://developer.mastercard.com/documentation/payment-account-reference) <a name="payment-account-reference-inquiry"></a>
 
 ```js
-
+{
+  paths: [
+    {
+      path: "/getPaymentAccountReference",
+      toEncrypt: [
+        {
+          element: "encryptedPayload.encryptedData",
+          obj: "encryptedPayload"
+        }],
+      toDecrypt: [
+        {
+          element: "encryptedPayload",
+          obj: "encryptedPayload.encryptedData"
+        }
+      ]
+    }
+  ],
+  oaepPaddingDigestAlgorithm: 'SHA-512',
+  ivFieldName: 'iv',
+  encryptedKeyFieldName: 'encryptedKey',
+  encryptedValueFieldName: 'encryptedData',
+  oaepHashingAlgorithmFieldName: 'oaepHashingAlgorithm',
+  publicKeyFingerprintFieldName: 'publicKeyFingerprint',
+  publicKeyFingerprintType: "certificate",
+  dataEncoding: 'hex',
+  encryptionCertificate: "./path/to/your/encryption.crt",
+  privateKey: "./path/to/private.key"
+}
 ```
 
 ### [Mastercard Pay-As-You-Go](https://developer.mastercard.com/documentation/mpqr-paygo) <a name="mastercard-pay-as-you-go"></a>

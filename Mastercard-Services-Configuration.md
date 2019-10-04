@@ -135,7 +135,7 @@ Predefined service configurations for the [Ruby client encryption](https://githu
 {
   paths: [
     {
-      path: "/installmentConfigdata",
+      path: "/installmentConfigData",
       toEncrypt: [
         {
           element: "configReqData.primaryAccountNumber",

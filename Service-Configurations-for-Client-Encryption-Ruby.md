@@ -6,7 +6,7 @@
     - [Installment APIs for Financial and Non-Financial Institutions](#installment-apis-for-financial-and-non-financial-institutions)
     - [Payment Account Management](#payment-account-management)
     - [Payment Account Reference Inquiry](#payment-account-reference-inquiry)
-    - [Mastercard Pay-As-You-Go](#mastercard-pay-as-you-go)
+    - [Mastercard Pay on Demand](#mastercard-pay-on-demand)
     - [Mastercard QR for Merchant Aggregators](#mastercard-qr-for-merchant-aggregators)
     - [Mastercard Directory Services](#mastercard-directory-services)
 
@@ -46,7 +46,7 @@ Predefined service configurations for the [Ruby client encryption](https://githu
 }
 ```
 
-### [MDES  Digital Enablement API](https://developer.mastercard.com/documentation/mdes-digital-enablement-api) <a name="mdes-digital-enablement-api"></a>
+### [MDES Digital Enablement API](https://developer.mastercard.com/documentation/mdes-digital-enablement-api) <a name="mdes-digital-enablement-api"></a>
 
 ```js
 {
@@ -166,7 +166,7 @@ Predefined service configurations for the [Ruby client encryption](https://githu
 }
 ```
 
-### [Payment Account Management](https://developer.mastercard.com/documentation/payment-account-management) <a name="payment-account-management"></a>
+### [Payment Account Management](https://developer.mastercard.com/payment-account-management/documentation/) <a name="payment-account-management"></a>
 
 ```js
 {
@@ -244,7 +244,7 @@ Predefined service configurations for the [Ruby client encryption](https://githu
 }
 ```
 
-### [Payment Account Reference Inquiry](https://developer.mastercard.com/documentation/payment-account-reference) <a name="payment-account-reference-inquiry"></a>
+### [Payment Account Reference Inquiry](https://developer.mastercard.com/product/payment-account-reference-inquiry/) <a name="payment-account-reference-inquiry"></a>
 
 ```js
 {
@@ -277,7 +277,7 @@ Predefined service configurations for the [Ruby client encryption](https://githu
 }
 ```
 
-### [Mastercard Pay-As-You-Go](https://developer.mastercard.com/documentation/mpqr-paygo) <a name="mastercard-pay-as-you-go"></a>
+### [Mastercard Pay on Demand](https://developer.mastercard.com/product/mastercard-pay-on-demand) <a name="mastercard-pay-on-demand"></a>
 
 ```js
 {
